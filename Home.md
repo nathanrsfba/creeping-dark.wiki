@@ -1,30 +1,20 @@
 Creeping Dark
 =============
 
-A standard kitchen-sink tech mod pack. With a bit of exploration. And a bit of
-progression. And an artifact hunt quest. But mostly a standard
-kitchen-sink tech mod pack.
+A standard kitchen-sink tech mod pack. With a bit of exploration. And a bit of progression. And an artifact hunt quest. But mostly a standard kitchen-sink tech mod pack.
 
 Also, the sun is slowly being blotted out.
 
-Welcome to Creeping Dark, a mod pack about saving the world. It contains many
-of your standard tech, magic, and dimension mods, with a twist. A plague is
-slowly covering the sky, blocking the sun. You must find the Sixteen keys to
-the end, retrieve the Dragon's egg, and bring it back to the Earth to cure
-it. Each tier of technology unlocks a new dimension, and each dimension
-unlocks a new tier of technology... and one of the Keys.
+Welcome to Creeping Dark, a mod pack about saving the world. It contains many of your standard tech, magic, and dimension mods, with a twist. A plague is slowly covering the sky, blocking the sun. You must find the Sixteen keys to the end, retrieve the Dragon's egg, and bring it back to the Earth to cure it. Each tier of technology unlocks a new dimension, and each dimension unlocks a new tier of technology... and one of the Keys.
 
-While there is a progression mechanic, the recipes are unchanged, with a few
-exceptions. Once you've "unlocked" a mod, it works the way it always has.
+While there is a progression mechanic, the recipes are unchanged, with a few exceptions. Once you've "unlocked" a mod, it works the way it always has.
 
 Installation
 ------------
 
-As of 1.5 Beta 8, Twitch no longer supports Minecraft mods, and its replacement
-isn't ready yet, so I'm now targetting GDLauncher. It's supposed to create
-CurseForge compatible packs, so feel free to use the official launcher
-(whenever it gets its shit together), but from now on GDLauncher will be the
-official platform for this pack.
+Instead of the official Curse launcher, I'm now targetting GDLauncher. It's supposed to create CurseForge compatible packs, so feel free to use the official launcher, but from now on GDLauncher will be the official platform for this pack.
+
+To install using GDLauncher:
 
 1. Download [GDLauncher](https://gdevs.io/)
 2. Download the latest version from the [Releases](https://github.com/nathanrsfba/creeping-dark/releases) page
