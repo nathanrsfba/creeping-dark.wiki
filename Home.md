@@ -19,3 +19,10 @@ To install using GDLauncher:
 1. Download [GDLauncher](https://gdevs.io/)
 2. Download the latest version from the [Releases](https://github.com/nathanrsfba/creeping-dark/releases) page
 3. Open GDLauncher, click the [+] button, select "Import Zip", then navigate to the Creeping Dark .zip file.
+
+More Information
+----------------
+
+* For FAQ, changelog, and server installation instructions, see the [Readme](https://github.com/nathanrsfba/creeping-dark#readme)
+* To see what's in the pack, check the [Mod List](https://github.com/nathanrsfba/creeping-dark/wiki/Mod-List)
+* To see an overview of the progression, see the [Progression Overview](https://github.com/nathanrsfba/creeping-dark/wiki/Progression-Overview)
