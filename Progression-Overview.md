@@ -31,7 +31,7 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
 * Hunting Dimension
   * Inside the Hunting Dimension you'll find a material called Porphyry. It generates like chunks of Diorite/Andesite/Granite. It unlocks the Tropics
   * You'll also find a miniboss with a key segment
-RFTools
+* RFTools
   * RFTools is also mostly locked, and requires certus quartz to craft machines. Apart from that the mod behaves as normal.
   * You'll need to generate some RFTools dimensions and explore them to find Dimensional Shard Ore
   * Once you find the shards, you use them to create the Mining Multitool, and unlock the Mining World
