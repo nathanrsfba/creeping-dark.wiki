@@ -39,7 +39,7 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
   * The mining world is an alternate source for Porphyry
   * There is also a miniboss with a key segment here
 * The Tropics
-  * You'll need a to make a Pina Colada with a drink mixer to enter the Tropics.
+  * You'll need a to make a Pina Colada with a drink mixer (which can be made using Porphyry) to enter the Tropics. Except for bamboo, the various Tropicraft plants don't generate outside the tropics, but you can substitute items from Harvestcraft.
   * You'll need to gather Azurite, Zirconium, and Chunks O' Head. With these you can make the Tropics Portal Enchanter wand. You'll need this to unlock Atum
 * Immersive Engineering
   * This is fully unlocked at the start of the game
