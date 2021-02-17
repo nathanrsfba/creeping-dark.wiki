@@ -84,7 +84,7 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
 * Botania
   * You'll need to get your basic setup created: Mana generation and storage
   * Once you have a mana pool (and some Actually Additions basics), you can create vis crystals, which unlocks Thaumcraft
-  * You'll need to create a runic alter, terrasteel, and eventually the Elven Gateway
+  * You'll need to create a runic altar, terrasteel, and eventually the Elven Gateway
   * With some Elven technology (a Conjuration Catalyst) you can create Skyroot trees, which unlocks the Aether
 * The Aether
   * With a skyroot bucket of water and some glowstone, you can create a portal to the Aether
@@ -98,7 +98,7 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
   * Once you have your arcane crafting table, you can create a resonating wand, which unlocks Astral Sorcery
   * Ultimately you'll have to create an infusion altar (and related tech)
 * Key Crafting
-  * During your quest, you'll acquire several incomplete keys: Earth, Air, Fire and Water, each from their respective realms.
+  * During your quest, you'll acquire the Elemental Key Cores: Earth, Air, Fire and Water, each from their respective realms. They need to be combined with animal, vegetable, and mineral components from the same realm to create the full key.
   * To create the Earth Key, you'll need to place the core on the Botania Runic Altar, along with the materials from the Erebus (and a piece of livingrock, as typical for the altar)
   * To create the Air Key, you'll need to place the core into the Infusion Altar, along with the materials from the Aether, and some Aer essense
   * To create the Fire Key, you'll need to place the core in an Arc Furnace, along with the materials from the Nether
