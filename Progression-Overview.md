@@ -1,6 +1,8 @@
 # Creeping Dark Overview #
 
-There are two tracks of progression: Technological and magical. They are mostly independent of each other, but you'll have to complete both to complete the pack
+There are two tracks of progression: Technological and magical. They are mostly independent of each other, but you'll have to complete both to reach the End and complete the pack.
+
+The in-game questbook gives details on all of this, with sections unlocked as you play. The following is a general overview.
 
 ## Tech Track ##
 
