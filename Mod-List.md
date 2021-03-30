@@ -50,10 +50,14 @@ Mods that focus on adding a single feature
   Easier and better crop farming
 * Applied Energistics 2  
   Store your stuff on disks in energy form
+* Construct's Armory  
+  Custom-built armor, in the style of Tinker's Construct
 * Immersive Petroleum  
   Oil for Immersive Engineering
 * Industrial Foregoing  
   Automated resource farming
+* Modular Powersuits  
+  Customizable armor that you can install various function modules into
 * NuclearCraft  
   Harness the power of the atom for large amounts of energy
 * Open Modular Turrets  
@@ -82,6 +86,8 @@ Mods that mostly add a single tool
   Ender chests and tanks with shared inventories
 * Exchangers  
   Easily swap blocks in the world
+* Gas Conduits  
+  EnderIO conduits for moving Mekanism gasses
 * Iron Backpacks  
   Bags to carry your stuff around in
 * Iron Chest  
@@ -105,14 +111,20 @@ Things to make your world look nice
 
 * BiblioCraft  
   Furniture and stuff
+* Blockcraftery  
+  Blocks don't have to be cubes anymore
 * Chisel  
   More decorative blocks
 * Chisels and Bits  
   Build with voxels
 * Cosmetic Armor Reworked  
   A separate set of 'visual' armor slots
+* Decocraft  
+  More furniture
 * Malisis Doors  
   Nicer doors
+* MrCrayfish's Furniture Mod  
+  Even more furniture
 
 ## Quality of Life ##
 Minor improvements to the MineCraft UI
