@@ -19,8 +19,8 @@ To install with GDLauncher:
 2. Click the [+] button
 3. Select "Import Zip"
 4. Copy and paste in one of the following URLs:
-   * [v1.5.4.1 (Release)](https://github.com/nathanrsfba/creeping-dark/releases/download/v1.5.4.1/Creeping.Dark-1.5.4.1.zip)
-   * [v1.5.5b1 (Beta)](https://github.com/nathanrsfba/creeping-dark/releases/download/1.5.5-beta.1/Creeping.Dark-1.5.5b1.zip)
+   * [v1.5.5 (Latest)](https://github.com/nathanrsfba/creeping-dark/releases/download/v1.5.5/Creeping.Dark-1.5.5.zip)
+   * [v1.5.4.1 (Previous)](https://github.com/nathanrsfba/creeping-dark/releases/download/v1.5.4.1/Creeping.Dark-1.5.4.1.zip)
    * You can also visit the [releases](https://github.com/nathanrsfba/creeping-dark/releases) page for other versions
 
 To install with the Curse launcher:
