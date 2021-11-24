@@ -48,13 +48,13 @@ Mods that focus on adding a single feature
   Build rockets and spaceships and explore deep space!
 * AgriCraft  
   Easier and better crop farming
-* Akashic Tome
+* Akashic Tome  
   Combine your guidebooks into one
 * Applied Energistics 2  
   Store your stuff on disks in energy form
 * Construct's Armory  
   Custom-built armor, in the style of Tinker's Construct
-* Epic Fight Mod
+* Epic Fight Mod  
   An update to melee combat
 * Immersive Petroleum  
   Oil for Immersive Engineering
@@ -62,7 +62,7 @@ Mods that focus on adding a single feature
   Automated resource farming
 * Modular Powersuits  
   Customizable armor that you can install various function modules into
-* Nature’s Compass
+* Nature’s Compass  
   Find the biome you’re looking for
 * NuclearCraft  
   Harness the power of the atom for large amounts of energy
@@ -78,7 +78,7 @@ Mods that focus on adding a single feature
   Acheive the dream of human flight!
 * Tinker’s Construct  
   Build your own weapons and tools
-* Tinkers Tool Leveling
+* Tinkers Tool Leveling  
   Tinkers tools get more upgrade slots as you use them
 
 ## Tools ##
@@ -175,7 +175,7 @@ Stuff that doesn't really fit the above categories
 
 * Aroma Backup  
   Automatically back up your world
-* Environmental Creepers
+* Environmental Creepers  
   Nerf creepers into the ground
 * Nutrition  
   Buffs for eating a balanced diet. Spice of Life Lite
@@ -183,4 +183,3 @@ Stuff that doesn't really fit the above categories
   Mine multiple blocks at once
 * Tomb Many Graves  
   Graves that hold your stuff when you die
-
