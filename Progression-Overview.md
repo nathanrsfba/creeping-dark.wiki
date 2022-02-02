@@ -24,7 +24,7 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
   * You'll need to face four bosses in order: The Naga, the Twilight Lich, the Minoshroom, and the Hydra. The latter drops a key segment
 * Applied Energistics 2
   * Aside from the usual AE2 setup, you'll need to craft a 4x4x4 Spatial IO Chamber
-  * Inside a specific Ender Chest, you'll find a Spatial IO disk. Inside it you'll find a miniboss with a key segment
+  * Inside a specific Ender Chest, you'll find a Spatial IO disk. You'll have to send yourself *inside* it to find one of the keys
 * Thermal Expansion
   * Most of Thermal Expansion is locked at the beginning of the game. The machines need Certus Quartz to craft. Other than that the mod behaves as normal.
   * You'll use several Thermal Expansion machines and items to craft the portal to the Hunting Dimension
