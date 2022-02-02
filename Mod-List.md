@@ -72,6 +72,8 @@ Mods that focus on adding a single feature
   Lua-based computers in MineCraft
 * Pam's HarvestCraft  
   Lots more plants and foods
+* Prefab
+  Prebuilt houses, so you don't have to
 * Redstone Arsenal  
   Powered armor and weapons
 * Simply Jetpacks 2  
@@ -80,6 +82,8 @@ Mods that focus on adding a single feature
   Build your own weapons and tools
 * Tinkers Tool Leveling  
   Tinkers tools get more upgrade slots as you use them
+* XNet
+  Advanced networks for moving resources around
 
 ## Tools ##
 Mods that mostly add a single tool
