@@ -82,7 +82,7 @@ Mods that focus on adding a single feature
   Build your own weapons and tools
 * Tinkers Tool Leveling  
   Tinkers tools get more upgrade slots as you use them
-* XNet
+* XNet  
   Advanced networks for moving resources around
 
 ## Tools ##
