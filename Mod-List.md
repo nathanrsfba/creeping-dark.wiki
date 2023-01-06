@@ -52,10 +52,13 @@ Mods that focus on adding a single feature
   Combine your guidebooks into one
 * Applied Energistics 2  
   Store your stuff on disks in energy form
+* Aqua Acrobatics
+  Aquatic Update-style swimming
 * Construct's Armory  
   Custom-built armor, in the style of Tinker's Construct
 * Epic Fight Mod  
   An update to melee combat
+* Farming for Blockheads: A better market block for Pam's, and more
 * Immersive Petroleum  
   Oil for Immersive Engineering
 * Industrial Foregoing  
@@ -131,12 +134,22 @@ Things to make your world look nice
   Build with voxels
 * Cosmetic Armor Reworked  
   A separate set of 'visual' armor slots
+* Debark
+  Stripped logs
 * Decocraft  
   More furniture
+* Macaw's Fences
+  More fences and walls
+* Macaw's Roofs
+  More roofing materials
+* Macaw's Windows
+  Nicer windows
 * Malisis Doors  
   Nicer doors
 * MrCrayfish's Furniture Mod  
   Even more furniture
+* Simply Light
+  More lights
 
 ## Quality of Life ##
 Minor improvements to the MineCraft UI
