@@ -47,3 +47,5 @@ Videos
 ------
 
 I've started a [Let's Play](https://www.youtube.com/playlist?list=PLlUI70l6DcKcC6z5OSs5d3iv2aWdS10BM) of the pack. Follow along as Mineman and I commit numerous skill issues and crimes against English.
+
+Mineman has [his own](https://www.youtube.com/playlist?list=PLHPeuNcYvymMtObH-1XLXnmn46xTGPwrT) perspective as well.
