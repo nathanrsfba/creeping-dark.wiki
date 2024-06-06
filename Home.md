@@ -42,3 +42,8 @@ More Information
 * For FAQ, changelog, and server installation instructions, see the [Readme](https://github.com/nathanrsfba/creeping-dark#readme)
 * To see what's in the pack, check the [Mod List](https://github.com/nathanrsfba/creeping-dark/wiki/Mod-List)
 * To see an overview of the progression, see the [Progression Overview](https://github.com/nathanrsfba/creeping-dark/wiki/Progression-Overview)
+
+Videos
+------
+
+I've started a [Let's Play](https://www.youtube.com/playlist?list=PLlUI70l6DcKcC6z5OSs5d3iv2aWdS10BM) of the pack. Follow along as Mineman and I commit numerous skill issues and crimes against English.
