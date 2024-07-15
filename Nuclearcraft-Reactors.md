@@ -210,15 +210,15 @@ HEHC1
 
 * Size: 5x3x5
 * Cells: 8
-* Cooling: 6500H/t
+* Cooling: 6620H/t
 * Efficiency: 400%
 * Heat multiplier: 800%
-* Max Base Heat: 101H/t
+* Max Base Heat: 103H/t
 
 ```
-ELtLE|L#C#L|m*G*m|L#C#L|ELtLE
- mcm |m*G*m|cGcGc|m*G*m| mcm 
-ELtLE|L#C#L|m*G*m|L#C#L|ELtLE
+ELtLE|L#C#L|t*G*t|L#C#L|ELtLE
+ tct |t*G*t|cGcGc|t*G*t| tct 
+ELtLE|L#C#L|t*G*t|L#C#L|ELtLE
 ```
 
 This reactor is a bit bigger and more expensive, but is an upgrade from almost
