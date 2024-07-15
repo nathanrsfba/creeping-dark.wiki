@@ -225,3 +225,29 @@ This reactor is a bit bigger and more expensive, but is an upgrade from almost
 all the reactors in this document. It has the same efficiency as HELC1, can
 handle the same fuels as any in the MEMC series, and comes close to matching
 the LELH designs for fuel selection.
+
+HEHC2 is superior if you have access to liquid helium.
+
+HEHC2
+-----
+"High Efficiency, High Cooling, design 2"
+
+* Size: 5x4x5
+* Cells: 8
+* Cooling: 8100H/t
+* Efficiency: 400%
+* Heat multiplier: 800%
+* Max Base Heat: 126H/t
+
+```
+EH HE|HRHRH| H H |HRHRH|EH HE
+ LtL |L#C#L|t*G*t|L#C#L| LtL 
+ tct |t*G*t|cGcGc|t*G*t| tct 
+ELtLE|L#C#L|t*G*t|L#C#L|ELtLE
+```
+
+This design is based on HEHC1. Basically, it takes HEHC1, extends it upwards one block, moves the enderium coolers into the new top corners, and uses the added space to add more coolers.
+
+This reactor is strictly superior to all previous reactors in this document: It has at least as good an efficiency as any previous design, and can handle hotter fuels than any previous design. In the default NC configuration, this can handle any low-enriched, non-oxidized fuels, and most oxidized ones as well.
+
+Theoretically, the bottom could be extended in the same way for even more cooling. This might enable the use of oxidized low-enriched fuels that HEHC2 can't handle.
