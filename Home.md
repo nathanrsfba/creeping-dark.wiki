@@ -10,26 +10,7 @@ Welcome to Creeping Dark, a mod pack about saving the world. It contains many of
 Installation
 ------------
 
-Creeping Dark officially supports GDLauncher as the preferred launcher
-platform, though it can be installed with the official Curse launcher as well.
-
-To install with GDLauncher:
-
-1. Install and launch [GDLauncher](https://gdevs.io/)
-2. Click the [+] button
-3. Select "Import Zip"
-4. Copy and paste in one of the following URLs:
-   * [v1.6.1 (Latest)](https://github.com/nathanrsfba/creeping-dark/releases/download/v1.6.1/Creeping.Dark-1.6.1.zip)
-   * [v1.6 (Previous)](https://github.com/nathanrsfba/creeping-dark/releases/download/v1.6/Creeping.Dark-1.6.zip)
-   * You can also visit the [releases](https://github.com/nathanrsfba/creeping-dark/releases) page for other versions
-
-To install with the Curse launcher:
-
-1. Install and launch the [CurseForge App](https://download.curseforge.com/)
-2. Download one of the files from the links above
-3. Click the "Create Custom Profile" button
-4. Click "import a previously created profile"
-5. Point it to the file you downloaded in step 2
+Check the [Readme](https://github.com/nathanrsfba/creeping-dark?tab=readme-ov-file#installation) for the latest installation instructions.
 
 Progression
 -----------
