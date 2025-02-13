@@ -10,7 +10,11 @@ Welcome to Creeping Dark, a mod pack about saving the world. It contains many of
 Installation
 ------------
 
-Check the [Readme](https://github.com/nathanrsfba/creeping-dark?tab=readme-ov-file#installation) for the latest installation instructions.
+Well, I finally got off my ass and submitted Creeping Dark to CurseForge! You can find it here:
+
+https://www.curseforge.com/minecraft/modpacks/creeping-dark
+
+Check the [Readme](https://github.com/nathanrsfba/creeping-dark?tab=readme-ov-file#installation) for manual installation and other detais.
 
 Progression
 -----------
