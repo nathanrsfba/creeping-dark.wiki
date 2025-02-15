@@ -28,6 +28,7 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
 * Thermal Expansion
   * Most of Thermal Expansion is locked at the beginning of the game. The machines need Certus Quartz to craft. Other than that the mod behaves as normal.
   * You'll use several Thermal Expansion machines and items to craft the portal to the Hunting Dimension
+  * You'll probably want to create a Pyrolytic Converter upgrade for the Redstone Furnace to create coal coke, which you'll need for arc furnace electrodes. That's the fast(er) way to do it.
 * Hunting Dimension
   * Inside the Hunting Dimension you'll find a material called Porphyry. It generates like chunks of Diorite/Andesite/Granite. It unlocks the Tropics
   * You'll also find a miniboss with a key segment
@@ -44,7 +45,7 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
 * Immersive Engineering
   * This is fully unlocked at the start of the game
   * You'll need to progress in the IE crafting tree until you can make a circuit board. With this you can fully unlock Extra Utilities 2.
-  * Ultimately you'll need to create an arc furnace. You should make a coke oven early on and start shovelling it full of coal. You'll need lots.
+  * Ultimately you'll need to create an arc furnace, which requires graphite electrodes. You'll need to create coal coke to craft the graphite. You can use the coke oven for this, but you'll want to start early. Thermal Expansion's Pyrolytic Converter is a faster, more upgradable option.
 * Extra Utilities 2
   * Once you have a circuit board, you can craft the EU2 resonator
   * With the resonator, you can turn the Portal Enchanter wand into the scarab to unlock Atum
@@ -71,7 +72,7 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
 * The Betweenlands
   * You'll need to kill the Dreadful Peat Mummy, who holds a key segment. You'll have to dig well into the Betweenlands tech tree to spawn this one
   * You'll also need to kill the Primordial Malevolence, who holds the Water Key Core
-  * You'll need the following materials: A wight heart, a spirit tree sapling (which itself is a miniboss), and valonite.
+  * You'll need the following materials: A wight heart, a spirit tree sapling (which itself is a miniboss drop), and valonite.
 * Advanced Rocketry
   * You'll need to dig into the tech tree and build a myriad of machinery to craft space gear
   * Next you'll need to build a rocket to fly to the moon
@@ -100,9 +101,9 @@ The in-game questbook gives details on all of this, with sections unlocked as yo
 * Key Crafting
   * During your quest, you'll acquire the Elemental Key Cores: Earth, Air, Fire and Water, each from their respective realms. They need to be combined with animal, vegetable, and mineral components from the same realm to create the full key.
   * To create the Earth Key, you'll need to place the core on the Botania Runic Altar, along with the materials from the Erebus (and a piece of livingrock, as typical for the altar)
-  * To create the Air Key, you'll need to place the core into the Infusion Altar, along with the materials from the Aether, and some Aer essense
+  * To create the Air Key, you'll need to place the core into the Infusion Altar, along with the materials from the Aether, and some Aer essence
   * To create the Fire Key, you'll need to place the core in an Arc Furnace, along with the materials from the Nether
-  * To create the Water Key, you'll need to place the core into the AA Empowerer, along with the materials from the Betweenlands, and a bucket of water
+  * To create the Water Key, you'll need to melt down the Betweenlands material in a smeltery, and pour it onto the key core
 * Astral Sorcery
   * You'll need to progress through several tiers of crafting altars, until you have the Celestial Altar
   * With the altar, you can finally combine all the key segments to craft the End Key
